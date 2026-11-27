@@ -109,3 +109,10 @@ temporary. QML warnings fail the test.
 The animation frames and paw mapping are derived from
 `saatvik333/wayland-bongocat`. See `THIRD_PARTY.md` and
 `LICENSE.wayland-bongocat`.
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/omarchy-bongocat**](https://github.com/HANCORE-linux/omarchy-bongocat), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
